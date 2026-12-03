@@ -1,0 +1,16 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# Data satelit ukuran besar di drive, link di readme
+*.SAFE/
+*.jp2
+*.zip
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
