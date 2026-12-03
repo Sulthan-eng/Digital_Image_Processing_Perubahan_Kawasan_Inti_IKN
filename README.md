@@ -7,13 +7,13 @@ Repositori ini berisi pipeline pengolahan citra penginderaan jauh untuk mengukur
 **Nama Kelompok** :
 - Alisya Duri Azizah (11241011)
 - Kanjeng Ratu Atha (11241039)
-- Sulthan Farizan Fawwaz(11241080)
+- Sulthan Farizan Fawwaz (11241080)
 
 ## Setup Environment
 
 1. Clone repositori dan masuk ke folder proyek:
    ```bash
-   git clone <url-repo>
+   git clone https://github.com/Sulthan-eng/Digital_Image_Processing_Perubahan_Kawasan_Inti_IKN.git
    cd Digital_Image_Processing_Perubahan_Kawasan_Inti_IKN
    ```
 
