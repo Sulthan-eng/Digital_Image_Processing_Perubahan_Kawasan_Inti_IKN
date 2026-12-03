@@ -1,2 +1,5 @@
-# Digital_Image_Processing_Perubahan_Kawasan_Inti_IKN
-Pipeline pengolahan citra digital untuk analisis perubahan tutupan lahan kawasan inti IKN (2022 vs 2026) menggunakan citra Sentinel-2 L2A
+# Analisis Perubahan Tutupan Lahan Kawasan Inti IKN (2022–2026)
+
+Repositori ini berisi pipeline pengolahan citra penginderaan jauh untuk mengukur transisi luas vegetasi, lahan terbuka, dan lahan terbangun di kawasan inti Ibu Kota Nusantara (IKN), Penajam Paser Utara, antara tahun 2022 dan 2026 menggunakan citra Sentinel-2 L2A.
+
+**Stack:** Python (`NumPy`, `OpenCV`, `scikit-image`, `rasterio`)
