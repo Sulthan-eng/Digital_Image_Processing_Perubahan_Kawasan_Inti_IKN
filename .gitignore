@@ -14,3 +14,6 @@ data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+*_BACKUP*
+results/preview_gt/
+results/ground_truth/
