@@ -13,7 +13,7 @@ Proyek Tugas Besar PCD: perubahan tutupan lahan kawasan inti IKN, 2022 vs 2026, 
 - Tulis di Jupyter Notebook (`.ipynb`), sederhana dan lurus. Tanpa class/OOP, tanpa folder `src/`, tanpa trik Python lanjutan.
 - Komentar dan teks markdown berbahasa Indonesia. Pakai path relatif.
 - Random seed `42`.
-- Jangan terlalu overengineer dalam menulis kodingan, tulis kodingan dengan fungsi yang wajar dipakai di pengolahan citra digital (rasterio, numpy, scikit-image, OpenCV) yang memang biasanya dibuat oleh mahasiswa yang baru/sedang belajar terkait ini
+- Jangan terlalu overengineer dalam menulis kodingan, tulis kodingan dengan fungsi yang lazim dipakai di pengolahan citra digital (rasterio, numpy, scikit-image, OpenCV) yang memang biasanya dibuat oleh mahasiswa yang baru/sedang belajar terkait ini
 
 ## Aturan teknis PCD (wajib)
 1. Analisis hanya memakai kanal asli `B02, B03, B04, B08, B11, SCL`. Reflektans = `(DN - 1000) / 10000`, DN=0 menjadi `NaN`. Dilarang memakai TCI/JPG/PNG untuk hitungan.
