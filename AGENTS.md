@@ -26,6 +26,3 @@ Proyek Tugas Besar PCD: perubahan tutupan lahan kawasan inti IKN, 2022 vs 2026, 
 - `data/groundtruth_ikn.csv` adalah label manual. Jangan menimpa atau mengubah labelnya.
 - Jangan commit `.SAFE`, `.jp2`, `.zip`, atau raster besar. `data/raw/` dan `data/processed/` tidak masuk Git.
 - Jangan meninggalkan path lokal absolut (misalnya `C:\...`) di kode atau output notebook.
-
-## Penggunaan AI
-- Catat bagian mana yang dibantu agent supaya bisa dilaporkan di lampiran laporan (alat, untuk apa, bagian mana).
