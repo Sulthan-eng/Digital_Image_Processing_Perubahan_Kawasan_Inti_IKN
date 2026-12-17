@@ -61,7 +61,7 @@ tahun,baris,kolom,lat,lon,kelas,catatan
 2022,1320,714,-1.030877,116.661372,vegetasi,kanopi hutan lebat
 2026,854,473,-0.988715,116.639715,ragu,perbatasan jalur jalan dan semak di bawah bayangan awan
 2026,795,1052,-0.983382,116.691756,ragu,perbatasan badan jalan raya dan tepi semak
-2026,808,964,-0.984558,116.683846,ragu,"perbatasan tanah terbuka, jalur jalan, dan vegetasi"
+2026,808,964,-0.984558,116.683846,terbuka,"perbatasan tanah terbuka, jalur jalan, dan vegetasi"
 2026,681,77,-0.97306,116.604125,terbuka,lahan pembukaan tanah merah gundul
 2026,1153,1011,-1.015771,116.688068,terbangun,persimpangan jalan dan kompleks bangunan konstruksi
 2026,924,154,-0.995045,116.611043,terbuka,lahan pembukaan tanah merah
@@ -76,13 +76,13 @@ tahun,baris,kolom,lat,lon,kelas,catatan
 2026,1553,1397,-1.051963,116.722758,air,badan sungai di tengah vegetasi
 2026,1282,144,-1.027433,116.610141,terbuka,lahan terbuka tanah cokelat luas
 2026,624,510,-0.967907,116.643043,terbuka,lahan pembukaan tanah merah dan jalur tanah
-2026,588,1322,-0.964657,116.716025,ragu,perbatasan jalur jalan sempit dan vegetasi
+2026,588,1322,-0.964657,116.716025,vegetasi,perbatasan jalur jalan sempit dan vegetasi
 2026,314,365,-0.93986,116.630014,terbuka,hamparan tanah terbuka cokelat luas
 2026,662,1387,-0.971352,116.721866,ragu,perbatasan tanah terbuka dan semak/vegetasi
 2026,900,435,-0.992876,116.636299,ragu,tertutup awan tipis di perbatasan jalan
 2026,683,154,-0.973241,116.611046,terbuka,lahan terbuka tanah cokelat
 2026,802,752,-0.984013,116.664792,terbuka,lahan pembukaan tanah merah
-2026,818,897,-0.985462,116.677824,ragu,perbatasan tanah terbuka dan semak di tepi jalan
+2026,818,897,-0.985462,116.677824,terbuka,perbatasan tanah terbuka dan semak di tepi jalan
 2026,1570,608,-1.053494,116.651842,ragu,"perbatasan tanah terbuka, bangunan, dan vegetasi"
 2026,1280,846,-1.027259,116.673236,ragu,tertutup awan putih
 2026,808,912,-0.984557,116.679173,ragu,perbatasan bahu jalan dan tanah terbuka/semak
