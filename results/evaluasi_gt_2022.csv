@@ -1,0 +1,5 @@
+kelas,jumlah_titik,TP,FP,FN,precision,recall,IoU
+vegetasi,28,28,0,0,1.0,1.0,1.0
+terbuka,24,24,0,0,1.0,1.0,1.0
+terbangun,4,4,0,0,1.0,1.0,1.0
+air,10,10,0,0,1.0,1.0,1.0
